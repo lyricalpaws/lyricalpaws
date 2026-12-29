@@ -13,7 +13,7 @@
 </p>
 <h1 align="center">Hi, welcome to our Github! 👋</h1>
 <p align="center">
-	We're Nebula; a plural a Biology major who tinkers with code in their freetime.<br>
+	We're Nebula; a plural a Biology major.<br>
 	<br>
 	You can reach us via:<br>
  	Discord - lyricalpaws<br>
